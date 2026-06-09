@@ -1,0 +1,42 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NFS-e ADN">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="48" x2="448" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8744F"/>
+      <stop offset="1" stop-color="#B0512F"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="156" y1="96" x2="360" y2="412" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDFBF6"/>
+      <stop offset="1" stop-color="#F1ECE0"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="286" y1="300" x2="426" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B2A27"/>
+      <stop offset="1" stop-color="#171614"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fondo squircle terracota -->
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect x="6" y="6" width="500" height="500" rx="110" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="3"/>
+
+  <!-- documento (NFS-e) con esquina doblada y sombra suave -->
+  <g>
+    <path d="M168 92 H300 L364 156 V400 A20 20 0 0 1 344 420 H168 A20 20 0 0 1 148 400 V112 A20 20 0 0 1 168 92 Z" fill="#9C4326" opacity="0.25" transform="translate(6,8)"/>
+    <path d="M168 92 H300 L364 156 V400 A20 20 0 0 1 344 420 H168 A20 20 0 0 1 148 400 V112 A20 20 0 0 1 168 92 Z" fill="url(#paper)"/>
+    <!-- esquina doblada -->
+    <path d="M300 92 L364 156 H316 A16 16 0 0 1 300 140 Z" fill="#DCD4C4"/>
+    <!-- líneas de texto (una en terracota = el dato clave) -->
+    <rect x="184" y="206" width="118" height="15" rx="7.5" fill="#D98A6E"/>
+    <rect x="184" y="242" width="144" height="14" rx="7" fill="#E7DCCC"/>
+    <rect x="184" y="278" width="110" height="14" rx="7" fill="#E7DCCC"/>
+  </g>
+
+  <!-- insignia de descarga -->
+  <g>
+    <circle cx="356" cy="372" r="78" fill="url(#bg)"/>
+    <circle cx="356" cy="372" r="66" fill="url(#badge)"/>
+    <!-- flecha hacia abajo + bandeja -->
+    <path d="M356 332 V392" stroke="#FBF6EE" stroke-width="14" stroke-linecap="round"/>
+    <path d="M330 372 L356 398 L382 372" stroke="#FBF6EE" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M324 408 H388" stroke="#D98A6E" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>
